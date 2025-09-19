@@ -8,7 +8,7 @@ public class ToDoEntity {
 
     @Id
     @Column(name = "id")
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.UUID)
     private Integer id;
 
     @Column(name = "descricao")
@@ -18,13 +18,7 @@ public class ToDoEntity {
     //Boolean com B maiusculo é usado qndo o valor pode ser nulo, caso o valor seja nulo e esteja boolean, vai dar erro
     private Boolean concluido;
 
-    public String getDescricao() {
-        return descricao;
-    }
-
-    public void setDescricao(String descricao) {
-        this.descricao = descricao;
-    }
+    //Getters and Setters
 
     public Integer getId() {
         return id;
@@ -32,6 +26,14 @@ public class ToDoEntity {
 
     public void setId(Integer id) {
         this.id = id;
+    }
+
+    public String getDescricao() {
+        return descricao;
+    }
+
+    public void setDescricao(String descricao) {
+        this.descricao = descricao;
     }
 
     public Boolean getConcluido() {
